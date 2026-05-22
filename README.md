@@ -181,8 +181,8 @@ jupyter notebook Demand_Surge_Prediction_for_Ride_Hailing.ipynb
 ## 🙋‍♂️ Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: [@Malka23](https://github.com/Malka23)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/malka-naaz-870338145)
 
 ---
 
